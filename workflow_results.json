@@ -1,0 +1,79 @@
+[
+  {
+    "complaint": "The Downside Up portal opens at different times each day. How do I predict when?",
+    "category": "portal",
+    "is_valid": true,
+    "validation_reason": "category 'portal' is in allowed list ['portal', 'monster', 'psychic', 'environmental']",
+    "investigation": "The most likely cause of the Downside Up portal opening at different times each day could be related to variable external factors or internal scheduling that are not disclosed in the complaint. To provide a more accurate prediction, additional information is needed regarding the criteria or conditions that determine the portal's opening times.",
+    "resolution": "To improve predictability for the Downside Up portal's opening times, we recommend implementing a transparent schedule that outlines the criteria or conditions influencing the portal's availability. This schedule should be communicated to users in advance, allowing them to anticipate when the portal will open based on the identified factors.",
+    "status": "closed",
+    "workflow_path": [
+      "intake",
+      "validate",
+      "investigate",
+      "resolve",
+      "close"
+    ]
+  },
+  {
+    "complaint": "Demogorgons sometimes work together and sometimes fight. What's their deal?",
+    "category": "monster",
+    "is_valid": true,
+    "validation_reason": "category 'monster' is in allowed list ['portal', 'monster', 'psychic', 'environmental']",
+    "investigation": "The Demogorgons' behavior of sometimes working together and sometimes fighting could be attributed to their instinctual nature, which may lead them to cooperate when facing a common threat or competing for resources. However, the complaint lacks details about the specific circumstances that trigger their cooperation or conflict, such as environmental factors or the presence of other creatures.",
+    "resolution": "To address the issue of Demogorgons' inconsistent behavior, we recommend implementing a controlled observation program to monitor their interactions in various environmental conditions and resource availability scenarios. By identifying specific triggers for their cooperation and conflict, we can develop strategies to manage their behavior more effectively, ensuring a more stable environment for both the Demogorgons and other creatures in the area.",
+    "status": "closed",
+    "workflow_path": [
+      "intake",
+      "validate",
+      "investigate",
+      "resolve",
+      "close"
+    ]
+  },
+  {
+    "complaint": "El can move things with her mind but can't lift heavy rocks. Why?",
+    "category": "psychic",
+    "is_valid": true,
+    "validation_reason": "category 'psychic' is in allowed list ['portal', 'monster', 'psychic', 'environmental']",
+    "investigation": "The most likely cause for El's inability to lift heavy rocks despite being able to move things with her mind could be related to the limitations of her psychic abilities, which may not extend to manipulating larger or denser objects. Additional information about the extent of her powers, such as the weight limit she can handle or any specific conditions that affect her abilities, would help clarify this issue.",
+    "resolution": "To enhance El's ability to lift heavy rocks, she could undergo targeted training to gradually increase her psychic strength and expand her capacity for manipulating larger and denser objects. This training could involve progressively working with heavier items to build her mental endurance and refine her control over her abilities, potentially allowing her to lift heavier rocks over time.",
+    "status": "closed",
+    "workflow_path": [
+      "intake",
+      "validate",
+      "investigate",
+      "resolve",
+      "close"
+    ]
+  },
+  {
+    "complaint": "Why do creatures and power lines react so strangely together?",
+    "category": "environmental",
+    "is_valid": true,
+    "validation_reason": "category 'environmental' is in allowed list ['portal', 'monster', 'psychic', 'environmental']",
+    "investigation": "The complaint suggests that there may be an unusual interaction between creatures and power lines, which could be due to electromagnetic fields emitted by the lines affecting animal behavior. However, more information is needed about the specific types of creatures involved and the nature of their reactions to fully understand the cause.",
+    "resolution": "To address the unusual interactions between creatures and power lines, a study should be conducted to monitor the behavior of specific animal species in proximity to power lines, focusing on their reactions to electromagnetic fields. Based on the findings, mitigation strategies such as adjusting the placement of power lines or implementing shielding techniques could be developed to minimize any negative impacts on wildlife behavior.",
+    "status": "closed",
+    "workflow_path": [
+      "intake",
+      "validate",
+      "investigate",
+      "resolve",
+      "close"
+    ]
+  },
+  {
+    "complaint": "This is not a valid complaint about something random",
+    "category": "other",
+    "is_valid": false,
+    "validation_reason": "category 'other' is NOT in allowed list ['portal', 'monster', 'psychic', 'environmental']",
+    "resolution": "Rejected: not a recognised Downside Up issue. Reason: category 'other' is NOT in allowed list ['portal', 'monster', 'psychic', 'environmental']",
+    "status": "rejected",
+    "workflow_path": [
+      "intake",
+      "validate",
+      "reject"
+    ]
+  }
+]
